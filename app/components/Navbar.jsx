@@ -33,7 +33,7 @@ const Navbar = ({ isDarkMode, setisDarkMode }) => {
       <nav
         className={` w-full fixed px-5 lg:px-8 xl:px-[8%] flex items-center justify-between py-4 z-50 transition-all duration-300 ${
           isScroll
-            ? "bg-white/50 backdrop-blur-lg shadow-sm dark:bg-darkBg dark:shadow-white/20"
+            ? "bg-white/50 backdrop-blur-xl shadow-sm dark:bg-darkBg dark:shadow-white/20"
             : ""
         }`}
       >
@@ -118,7 +118,7 @@ const Navbar = ({ isDarkMode, setisDarkMode }) => {
 
         <ul
           ref={sideMenuRef}
-          className="flex md:hidden flex-col gap-4 py-20 px-10 fixed -right-64 top-0 bottom-0 w-64 z-50 h-screen bg-rose-200 transition-all ease-linear duration-300 dark:bg-[#2C084C] dark:text-white"
+          className="flex md:hidden flex-col gap-4 py-20 px-10 fixed -right-64 top-0 bottom-0 w-64 z-50 h-screen bg-white/90 transition-all ease-linear duration-300 dark:bg-[#2C084C] dark:text-white"
         >
           <div>
             <Image
