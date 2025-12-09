@@ -26,7 +26,7 @@ const About = ({ isDarkMode }) => {
         transition={{ duration: 0.5, delay: 0.5 }}
         className="text-center text-5xl font-medium"
       >
-        About me me
+        About me sir g
       </motion.h2>
       <motion.div
         initial={{ opacity: 0 }}
